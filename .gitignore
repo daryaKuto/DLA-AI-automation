@@ -1,0 +1,30 @@
+# Sensitive/user-specific data
+capability statement/
+solicitations/
+results/
+.solicitation_pdf
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings (may contain user-specific permissions)
+.claude/settings.local.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Task management (session-specific)
+tasks/
